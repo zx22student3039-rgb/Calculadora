@@ -5,9 +5,12 @@ def restar(a, b):
     return a - b
 
 def dividir(a, b):
-    return a - b
+    return a / b
+
 
 
 print(sumar(2, 3))
 print(restar(5, 2))
 print(dividir(5, 2))
+
+

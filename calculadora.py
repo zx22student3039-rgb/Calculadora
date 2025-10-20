@@ -1,5 +1,5 @@
-def sumar(a, b):
-    return a + b
+def sumar(c, d):
+    return c + d
 
 def restar(a, b):
     return a - b
